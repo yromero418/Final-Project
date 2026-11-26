@@ -8,6 +8,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float groundDistance = 0.2f;
     [SerializeField] private LayerMask groundLayer;
 
+    [SerializeField] private float fallThreshold = -10f;
+    [SerializeField] private Vector3 respawnPoint = new Vector3(-8f, 2f, 0f);
+
     [Header("Movement")]
     [SerializeField] private float moveSpeed = 6f;
 
@@ -33,6 +36,10 @@ public class PlayerController : MonoBehaviour
         if (Input.GetButtonDown("Jump") && isGrounded) {
             rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
         }
+
+        if (transform.position.y < fallThreshold) {
+            Respawn();
+        }
     }
 
     private void CheckGround() {
@@ -45,4 +52,10 @@ public class PlayerController : MonoBehaviour
         Gizmos.DrawWireSphere(groundCheck.position, groundDistance);
     }
 
+    public void Respawn() {
+        Debug.Log("Player Respawned");
+
+        rb.velocity = Vector3.zero;
+        transform.position = respawnPoint;
+    }
 }

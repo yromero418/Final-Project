@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class EnemyCollision : MonoBehaviour {
-    [SerializeField] private Vector3 respawnPoint = new Vector3(-8f, 2f, 0f);
 
     private void OnCollisionEnter(Collision collision) {
         if (!collision.gameObject.CompareTag("Player")) return;
@@ -20,6 +19,9 @@ public class EnemyCollision : MonoBehaviour {
                 return;
             }
         }
-        collision.transform.position = respawnPoint;
+        PlayerController player = collision.gameObject.GetComponent<PlayerController>();
+        if (player != null) {
+            player.Respawn();
+        }
     }
 }
