@@ -522,6 +522,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   levelCompleteText: {fileID: 1532632800}
+  nextSceneName: Level3
+  delayBeforeLoading: 3
 --- !u!1 &526141956
 GameObject:
   m_ObjectHideFlags: 0
