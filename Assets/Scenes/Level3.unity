@@ -553,6 +553,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   levelCompleteText: {fileID: 1532632800}
+  nextSceneName: WinScene
+  delayBeforeLoading: 3
 --- !u!1 &317763891
 GameObject:
   m_ObjectHideFlags: 0
@@ -2779,10 +2781,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'PLOT FOUND!
-
-
-    Wait... The missing plot WAS the plot?!'
+  m_Text: LEVEL 3 COMPLETE!
 --- !u!222 &1532632803
 CanvasRenderer:
   m_ObjectHideFlags: 0
