@@ -7,12 +7,16 @@ public class GameManager : MonoBehaviour {
     public static GameManager Instance;
 
     [SerializeField] private Text scoreText;
+    [SerializeField] private Text deathText;
 
     private int coinCount;
+    private int deathCount;
 
     private void Awake() {
         Instance = this;
+
         UpdateScoreUI();
+        UpdateDeathUI();
     }
 
     public void AddCoin() {
@@ -20,7 +24,16 @@ public class GameManager : MonoBehaviour {
         UpdateScoreUI();
     }
 
+    public void AddDeath() {
+        deathCount++;
+        UpdateDeathUI();
+    }
+
     private void UpdateScoreUI() {
         scoreText.text = "Coins: " + coinCount;
+    }
+
+    private void UpdateDeathUI() {
+        deathText.text = "Deaths: " + deathCount;
     }
 }

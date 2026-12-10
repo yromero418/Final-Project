@@ -21,7 +21,7 @@ public class EnemyCollision : MonoBehaviour {
         }
         PlayerController player = collision.gameObject.GetComponent<PlayerController>();
         if (player != null) {
-            player.Respawn();
+            player.Die();
         }
     }
 }
