@@ -54,4 +54,13 @@ public class GameManager : MonoBehaviour {
     public int GetDeaths() {
         return deathCount;
     }
+
+    public void ResetStats() {
+        coinCount = 0;
+        deathCount = 0;
+
+        UpdateScoreUI();
+        UpdateDeathUI();
+    }
+
 }

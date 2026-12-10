@@ -599,10 +599,10 @@ MonoBehaviour:
 
     Controls:
 
-    A / D = Move
+    A / D or Left/Right Arrow
+    = Move
 
-    Space
-    = Jump
+    Space = Jump
 
 
     Jump on enemies to defeat them.
