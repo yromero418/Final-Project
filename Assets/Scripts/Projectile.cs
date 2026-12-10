@@ -5,6 +5,10 @@ using UnityEngine;
 public class Projectile : MonoBehaviour {
     [SerializeField] private float speed = 5f;
 
+    private void Start() {
+        Destroy(gameObject, 5f);
+    }
+
     private void Update() {
         transform.Translate(Vector3.left * speed * Time.deltaTime);
     }
@@ -14,8 +18,10 @@ public class Projectile : MonoBehaviour {
             PlayerController player = other.GetComponent<PlayerController>();
 
             if (player != null) {
-                player.Respawn();
+                player.Die();
             }
+
+            Destroy(gameObject);
         }
     }
 }
