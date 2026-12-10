@@ -13,7 +13,13 @@ public class GameManager : MonoBehaviour {
     private int deathCount;
 
     private void Awake() {
-        Instance = this;
+        if (Instance == null) {
+            Instance = this;
+        }
+        else {
+            Destroy(gameObject);
+            return;
+        }
 
         UpdateScoreUI();
         UpdateDeathUI();
@@ -30,10 +36,22 @@ public class GameManager : MonoBehaviour {
     }
 
     private void UpdateScoreUI() {
-        scoreText.text = "Coins: " + coinCount;
+        if (scoreText != null) {
+            scoreText.text = "Coins: " + coinCount;
+        }
     }
 
     private void UpdateDeathUI() {
-        deathText.text = "Deaths: " + deathCount;
+        if (deathText != null) {
+            deathText.text = "Deaths: " + deathCount;
+        }
+    }
+
+    public int GetCoins() {
+        return coinCount;
+    }
+
+    public int GetDeaths() {
+        return deathCount;
     }
 }
