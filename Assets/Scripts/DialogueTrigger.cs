@@ -1,30 +1,30 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.UI;
 
-public class DialogueTrigger : MonoBehaviour {
-    [SerializeField] private GameObject dialogueTextObject;
-    [SerializeField] private Text dialogueText;
+public class DialogueTrigger : MonoBehaviour
+{
+    [Header("Dialogue Settings")]
+    [SerializeField] private DialogueManager dialogueManager;
+    [SerializeField] private string speaker = "HERO";
 
     [TextArea]
     [SerializeField] private string message;
 
     private bool triggered = false;
 
-    private void OnTriggerEnter(Collider other) {
+    private void OnTriggerEnter(Collider other)
+    {
         if (triggered) return;
 
-        if (other.CompareTag("Player")) {
-            triggered = true;
-            dialogueTextObject.SetActive(true);
-            dialogueText.text = message;
-            StartCoroutine(HideDialogue());
-        }
-    }
+        if (other.CompareTag("Player"))
+        {
+            if (dialogueManager == null)
+            {
+                Debug.LogWarning("DialogueManager is not assigned.", this);
+                return;
+            }
 
-    private IEnumerator HideDialogue() {
-        yield return new WaitForSeconds(5f);
-        dialogueTextObject.SetActive(false);
+            triggered = true;
+            dialogueManager.ShowDialogue(speaker, message);
+        }
     }
 }
