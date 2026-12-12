@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.18028356, g: 0.2257137, b: 0.3069222, a: 1}
+  m_IndirectSpecularColor: {r: 0.18028331, g: 0.2257133, b: 0.3069217, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -1007,8 +1007,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d4611bcbcbbaf141b02eb7170462374, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  dialogueTextObject: {fileID: 17504186}
-  dialogueText: {fileID: 17504188}
+  dialogueManager: {fileID: 1516255265}
+  speaker: HERO
   message: Nobody trained these enemies very well.
 --- !u!65 &563290487
 BoxCollider:
@@ -1842,8 +1842,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d4611bcbcbbaf141b02eb7170462374, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  dialogueTextObject: {fileID: 17504186}
-  dialogueText: {fileID: 17504188}
+  dialogueManager: {fileID: 1516255265}
+  speaker: HERO
   message: Maybe Level 3 has the plot.
 --- !u!65 &1197662719
 BoxCollider:
@@ -2298,6 +2298,17 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1516255265 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6779357430149022544, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+  m_PrefabInstance: {fileID: 2112297520}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35f4930fa47c9804787be39fbf7eea80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1532632800
 GameObject:
   m_ObjectHideFlags: 0
@@ -3552,6 +3563,103 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2e636d75bb75bce4a9af96ae852058ec, type: 3}
+--- !u!1001 &2112297520
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_RootOrder
+      value: 42
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022547, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6779357430149022559, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
+      propertyPath: m_Name
+      value: DialogueCanvas
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: be4534b55a3f45e428fa7a3b0bd3a3b9, type: 3}
 --- !u!1 &2136791408
 GameObject:
   m_ObjectHideFlags: 0
@@ -3582,8 +3690,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d4611bcbcbbaf141b02eb7170462374, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  dialogueTextObject: {fileID: 17504186}
-  dialogueText: {fileID: 17504188}
+  dialogueManager: {fileID: 1516255265}
+  speaker: HERO
   message: I still haven't found the plot.
 --- !u!65 &2136791410
 BoxCollider:
