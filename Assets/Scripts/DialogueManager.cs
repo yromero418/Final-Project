@@ -30,11 +30,24 @@ public class DialogueManager : MonoBehaviour
 
         dialoguePanel.SetActive(true);
         isDialogueActive = true;
+
+        Time.timeScale = 0f;
     }
 
     public void HideDialogue()
     {
         dialoguePanel.SetActive(false);
         isDialogueActive = false;
+
+        Time.timeScale = 1f;
+    }
+
+    private void OnDisable()
+    {
+        if (isDialogueActive)
+        {
+            Time.timeScale = 1f;
+            isDialogueActive = false;
+        }
     }
 }

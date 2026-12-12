@@ -1491,7 +1491,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueManager: {fileID: 2098725354}
   speaker: HERO
-  message: Maybe the missing plot is behind that flag. Hey you outside the screen!
+  message: Maybe the missing plot is behind that flag. Hey, you, outside the screen!
     Get me there!
 --- !u!65 &1137435952
 BoxCollider:
@@ -3171,7 +3171,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueManager: {fileID: 2098725354}
   speaker: HERO
-  message: I collected all the coin!!! Which I don't know why!!!
+  message: I collected all the coins!!! Which I don't know why!!!
 --- !u!65 &2136791410
 BoxCollider:
   m_ObjectHideFlags: 0

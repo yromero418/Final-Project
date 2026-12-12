@@ -4,7 +4,6 @@ public class DialogueTrigger : MonoBehaviour
 {
     [Header("Dialogue Settings")]
     [SerializeField] private DialogueManager dialogueManager;
-
     [SerializeField] private string speaker = "HERO";
 
     [TextArea]
